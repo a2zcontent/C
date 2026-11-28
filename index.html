@@ -550,10 +550,7 @@
   </div>
 
   <script>
-    // =========================================================
-    // CONFIGURATION: Paste your live Cashfree link below
-    // =========================================================
-    const CASHFREE_PAYMENT_LINK = "https://payments.cashfree.com/forms/YOUR_LINK_HERE";
+    const CASHFREE_PAYMENT_LINK = "https://payments.cashfree.com/forms/Natwar";
     const DELIVERY_PDF_LINK = "https://drive.google.com/file/d/1UZCLvpKiy9wTfO1KzyxfPtlsO2_SGxy2/view?usp=drivesdk";
 
     const POLICIES = {
@@ -606,10 +603,6 @@
     };
 
     function proceedToCheckout() {
-      if (!CASHFREE_PAYMENT_LINK || CASHFREE_PAYMENT_LINK.includes("YOUR_LINK_HERE")) {
-        alert("Please update CASHFREE_PAYMENT_LINK in the HTML script with your live Cashfree link.");
-        return;
-      }
       window.location.href = CASHFREE_PAYMENT_LINK;
     }
 
